@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fffbeb;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(90deg, #7c2d12, #b45309, #f59e0b);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 30px;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.judul-sekolah {
+  display: flex;
+  flex-direction: column;
+}
+
+.judul-sekolah h1, .judul-sekolah p {
+  margin: 0;
+}
+
+.logo {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 50%;
+    padding: 4px;
+    border: 2px solid #fde68a;
+}
+
+.judul-sekolah h1 {
+    font-size: 19px;
+}
+
+.judul-sekolah p {
+    font-size: 13px;
+    color: #fef3c7;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.menu a:hover {
+    background-color: rgba(255,255,255,0.25);
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #92400e, #d97706, #065f46);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    margin: 20px;
+    border-radius: 18px;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    margin-bottom: 22px;
+    font-size: 15px;
+}
+
+.pencarian {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.pencarian input {
+    width: 340px;
+    max-width: 80%;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+}
+
+.pencarian button {
+    background-color: #065f46;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.pencarian button:hover {
+    background-color: #047857;
+}
+
+/* Katalog Buku */
+.katalog {
+    max-width: 1150px;
+    margin: auto;
+    padding: 20px 30px 40px;
+}
+
+.judul-section {
+    color: #92400e;
+    margin-bottom: 24px;
+    border-bottom: 3px solid #f59e0b;
+    padding-bottom: 8px;
+    font-size: 24px;
+}
+
+.buku-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    width: 260px;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 14px rgba(0,0,0,0.08);
+    text-align: center;
+    padding-bottom: 18px;
+    border-top: 5px solid #d97706;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card:nth-child(2) { border-top-color: #065f46; }
+.card:nth-child(3) { border-top-color: #1e40af; }
+.card:nth-child(4) { border-top-color: #dc2626; }
+.card:nth-child(5) { border-top-color: #7c3aed; }
+.card:nth-child(6) { border-top-color: #0ea5e9; }
+
+.gambar-buku {
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+    display: block;
+}
+
+.card h3 {
+    font-size: 17px;
+    margin: 14px 10px 6px;
+    color: #7c2d12;
+}
+
+.penulis, .kategori {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 4px;
+}
+
+.stok {
+    font-size: 13px;
+    font-weight: bold;
+    color: #16a34a;
+    margin: 8px 0 12px;
+}
+
+.card button {
+    background-color: #b45309;
+    color: white;
+    border: none;
+    padding: 8px 26px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.card button:hover {
+    background-color: #065f46;
+}
+
+/* Tentang */
+.tentang {
+    background: linear-gradient(90deg, #fef3c7, #d1fae5);
+    text-align: center;
+    padding: 32px 20px;
+    margin: 0 30px 35px;
+    border-radius: 14px;
+    border: 2px dashed #d97706;
+}
+
+.tentang h2 {
+    color: #92400e;
+    margin-bottom: 10px;
+}
+
+.tentang p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* Footer */
+.footer {
+    background-color: #451a03;
+    color: #fde68a;
+    text-align: center;
+    padding: 16px;
+    font-size: 13px;
+}
+
+/* Tampilan HP */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .menu a {
+        margin: 0 6px;
+    }
+    .hero {
+        margin: 12px;
+    }
+}
